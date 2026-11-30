@@ -6,7 +6,7 @@ A free fixed-range volume profile indicator for MT5.
 
 ## Why I built it
 
-I wanted to find the horizontal levels that matter most: the prices where the most volume actually changed hands, which is where larger participants are more likely to be active. On TradingView a volume profile comes free. On MetaTrader 5 there was no equivalent I was happy with, so I built one and I now use it in my own trading every day.
+I wanted to find the horizontal levels that matter most: the prices where the most volume actually changed hands, which is where larger participants are more likely to be active. On TradingView a volume profile comes free. On MetaTrader 5 there was no equivalent I was happy with, so I built one, and it's now part of my own trading.
 
 ## What it does
 
