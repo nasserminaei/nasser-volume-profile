@@ -67,3 +67,4 @@ Found a bug or have an idea? Open an [issue](../../issues). I'd also like to hea
 ## Versions
 
 - **1.0.0** (Dec 2026): first public release.
+- **1.0.1** (Dec 2026): fix. Removing the indicator now clears everything it drew, including when MT5 is still busy loading.
